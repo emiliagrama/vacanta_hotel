@@ -142,6 +142,7 @@ export default class extends Controller {
         relaxSection.classList.remove("is-filter-hidden")
       }
     }
+
     // 2) Hide empty rows
     scope.querySelectorAll(".offers-two-col-row").forEach((row) => {
       const rowCards = row.querySelectorAll('.offer-card[data-vacanta]')
@@ -156,12 +157,7 @@ export default class extends Controller {
       col.classList.toggle("is-filter-hidden", !hasVisible)
     })
 
-    scope.querySelectorAll(".offers-two-col-row").forEach((row) => {
-      const visibleCols = Array.from(row.querySelectorAll(".offers-two-col")).filter(
-        (col) => !col.classList.contains("is-filter-hidden")
-      )
-      row.classList.toggle("is-single", visibleCols.length === 1)
-    })
+
 
     // 4) Program block hiding
     scope.querySelectorAll(".offers-program-block").forEach((block) => {
