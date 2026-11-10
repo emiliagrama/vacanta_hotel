@@ -150,14 +150,12 @@ export default class extends Controller {
       row.classList.toggle("is-filter-hidden", !anyVisible)
     })
 
-    // 3) Hide empty columns + mark single-column rows
+    // 3) Hide empty columns 
     scope.querySelectorAll(".offers-two-col").forEach((col) => {
       const cardsInCol = Array.from(col.querySelectorAll('.offer-card[data-vacanta]'))
       const hasVisible = cardsInCol.some((c) => !c.classList.contains("is-filter-hidden"))
       col.classList.toggle("is-filter-hidden", !hasVisible)
     })
-
-
 
     // 4) Program block hiding
     scope.querySelectorAll(".offers-program-block").forEach((block) => {
