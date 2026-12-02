@@ -21,39 +21,39 @@
   <div class="offer-details">
     <h4><%= offer_title(variant) %></h4>
 
-    <div class="offer-price">
-      <span class="offer-price-amount"><%= number_with_delimiter(variant.price_ron) %></span>
-      <span class="offer-price-currency">lei</span>
-    </div>
+  <div class="offer-price">
+    <span class="offer-price-amount"><%= number_with_delimiter(variant.price_ron) %></span>
+    <span class="offer-price-currency">lei</span>
+  </div>
 
-    <%# Everything else hidden behind toggle %>
-    <div class="offer-more" data-controller="offer-details">
-      <button
-        type="button"
-        class="offer-more-btn"
-        data-action="offer-details#toggle"
-        data-offer-details-target="button"
-        aria-expanded="false"
-      >
-        Citește mai mult
-      </button>
+  <%# Everything else hidden behind toggle %>
+  <div class="offer-more" data-controller="offer-details">
+    <button
+      type="button"
+      class="offer-more-btn"
+      data-action="offer-details#toggle"
+      data-offer-details-target="button"
+      aria-expanded="false"
+    >
+      Citește mai mult
+    </button>
 
-      <div class="offer-hidden is-collapsed" data-offer-details-target="details">
-        <ul class="offer-summary">
-          <% summary_lines.each do |line| %>
+    <div class="offer-hidden is-collapsed" data-offer-details-target="details">
+      <ul class="offer-summary">
+        <% summary_lines.each do |line| %>
+          <li><%= line %></li>
+        <% end %>
+      </ul>
+
+      <% if details_lines.present? %>
+        <ul class="offer-details-list">
+          <% details_lines.each do |line| %>
             <li><%= line %></li>
           <% end %>
         </ul>
-
-        <% if details_lines.present? %>
-          <ul class="offer-details-list">
-            <% details_lines.each do |line| %>
-              <li><%= line %></li>
-            <% end %>
-          </ul>
-        <% end %>
-      </div>
+      <% end %>
     </div>
+  </div>
 
 <%= link_to "Rezervă acum",
     contact_path(

@@ -1585,9 +1585,10 @@ details[open] .details-toggle::before { transform: rotate(90deg); }
 }
 
 .offer-price-currency {
-  font-size: 14px;
+  font-size: 15px;
   margin-left: 6px;
   opacity: 0.65;
+  color: #b9972f;
 }
 
 /* Keep lists tidy */
