@@ -148,9 +148,13 @@ The hotel reception needs to understand which vacation package a visitor is inte
 
 Selected offer information is carried into the enquiry workflow and included in email notifications, reducing ambiguity in customer communication.
 
-### Calendar Restrictions
+### Contact Form & Dynamic Date Selection
 
-Flatpickr is used to implement dynamic date selection restrictions based on business requirements.
+The contact page integrates Flatpickr to manage arrival and departure date selection with dynamic calendar restrictions.
+
+The datepicker applies business-specific rules to guide visitors toward valid stay dates.
+
+The enquiry form also preserves selected vacation package information and includes it in the email notification sent to the hotel reception.
 
 ### Production Deployment
 
