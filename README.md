@@ -185,9 +185,7 @@ Start the Rails server:
 bin/rails server
 ```
 
-The application is available at:
-
-http://localhost:3000
+The application runs locally at `http://localhost:3000`.
 
 Environment-specific credentials must be configured locally and must not be committed to version control.
 
@@ -202,7 +200,6 @@ The application is maintained and updated according to evolving business require
 **Emilia Grama — Full-Stack Web Developer**
 
 - Portfolio: https://emiliagrama.com
-- GitHub: https://github.com/emiliagrama
 
 ## Project Type
 
